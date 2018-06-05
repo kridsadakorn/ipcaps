@@ -3,9 +3,9 @@ title: "NEWS"
 author: "Kridsadakorn Chaichoompu"
 date: "05/06/2018"
 output:
-  pdf_document: default
   html_document:
     keep_md: yes
+  pdf_document: default
 ---
 
 ```{r setup, include=FALSE}
@@ -14,9 +14,10 @@ knitr::opts_chunk$set(echo = TRUE)
 
 # IPCAPS 1.1.2
 
-## Updates
+## Fixed Bugs
 
-* Changed to use KRIS:plot3views to replace the codes for generating plots
+* Removed all examples for roxygen2 for all internal functions
+* Removed all "library(IPCAPS)" in unit tests and examples
 
 
 # IPCAPS 1.1.1

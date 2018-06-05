@@ -3,9 +3,9 @@ title: "README"
 author: "Kridsadakorn Chaichoompu"
 date: "05/06/2018"
 output:
-  pdf_document: default
   html_document:
     keep_md: yes
+  pdf_document: default
 ---
 
 ```{r setup, include=FALSE}
@@ -26,22 +26,36 @@ Gaussian mixture modeling of principal components and Clustering EM estimation
 as in Lebret et al. (2015). In each iteration, rough clusters and outliers are 
 also identified using our own method called RubikClust (R package ```KRIS```).
 
-The R package ```IPCAPS``` requires ```KRIS```.
+The R package ```IPCAPS``` requires ```stats```, ```utils```, ```graphics```, 
+```grDevices```, ```MASS```, ```Matrix```, ```expm```, ```KRIS```, ```fpc```, 
+```LPCM```, ```apcluster```, ```Rmixmod```.
 
 Here is the list of functions in the R package ```IPCAPS```:
 
 * ```export.groups```
 * ```get.node.info```
 * ```ipcaps```
+* ```save.eigenplots.html```
 * ```save.html```
+* ```save.plots.cluster.html```
+* ```save.plots.label.html```
 * ```save.plots```
 * ```top.discriminator```
 
 Moreover, here is the list of example datasets in the R package ```IPCAPS```:
 
-* ```sim5pop```
-* ```pop_labels```
-* ```PCs```
+* ```label```
+* ```PC```
+* ```raw.data```
+
+Lastly, here is the list of example data files included in the directory ```extdata``` of ```IPCAPS```:
+
+* ```IPCAPS_example.bed```
+* ```IPCAPS_example.bim```
+* ```IPCAPS_example.fam```
+* ```IPCAPS_example_PC10.txt```
+* ```IPCAPS_example_individuals.txt```
+* ```IPCAPS_example_rowVar_colInd.txt```
 
 ## Installation
 
