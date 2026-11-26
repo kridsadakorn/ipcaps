@@ -1,3 +1,9 @@
+# IPCAPS 1.1.11
+
+* Rewrote `inst/CITATION` with `bibentry()` and `c(person())` instead of the old-style `citEntry()`/`personList()`, and fixed the package name in its text version (ISSUE-001).
+* Removed the unused packages `Matrix` and `expm` from Imports (ISSUE-002).
+* Updated the GitHub Actions check workflow to r-lib/actions v2 on macOS, Windows and Ubuntu (ISSUE-003).
+
 # IPCAPS 1.1.10
 
 * Updated the package according to this issue
