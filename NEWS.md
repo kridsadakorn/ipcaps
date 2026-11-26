@@ -1,3 +1,7 @@
+# IPCAPS 1.1.13
+
+* Rewrote the README to be easier to read: a short "How it works" section, a quick start that hides the long progress log, a description of the output files, and an updated R-CMD-check badge (ISSUE-005).
+
 # IPCAPS 1.1.12
 
 * Fixed spelling and grammar in the function documentation, README, DESCRIPTION and NEWS, corrected the citation of Rmixmod, and reworded console messages ("already exists", "were split into") (ISSUE-004).

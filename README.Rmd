@@ -16,7 +16,7 @@ knitr::opts_chunk$set(
 # IPCAPS <img src="man/figures/ipcaps_logo.png" align="right" />
 
 <!-- badges: start -->
-[![R-CMD-check](https://github.com/kridsadakorn/ipcaps/workflows/R-CMD-check/badge.svg)](https://github.com/kridsadakorn/ipcaps/actions)
+[![R-CMD-check](https://github.com/kridsadakorn/ipcaps/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/kridsadakorn/ipcaps/actions/workflows/R-CMD-check.yaml)
 [![CRAN status](https://www.r-pkg.org/badges/version/IPCAPS)](https://CRAN.R-project.org/package=IPCAPS)
 [![codecov](https://codecov.io/gh/kridsadakorn/ipcaps/branch/master/graph/badge.svg?token=GGF640V5QY)](https://codecov.io/gh/kridsadakorn/ipcaps)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
@@ -24,75 +24,105 @@ knitr::opts_chunk$set(
 [![DOI](https://zenodo.org/badge/333291312.svg)](https://zenodo.org/badge/latestdoi/333291312)
 <!-- badges: end -->
 
-```IPCAPS``` is an unsupervised clustering algorithm based on 
-iterative pruning to capture population structure. This version supports ordinal 
-data which can be applied directly to SNP data to identify fine-level population 
-structure and it is built on the iterative pruning Principal Component Analysis 
-(ipPCA) algorithm by Intarapanich et al. (2009) <doi: 10.1186/1471-2105-10-382> 
-and Limpiti et al. (2011) <doi: 10.1186/1471-2105-12-255>. The IPCAPS 
-involves an iterative process using multiple splits based on multivariate 
-Gaussian mixture modeling of principal components and clustering EM estimation 
-as in Lebret et al. (2015) <doi: 10.18637/jss.v067.i06>. In each iteration, rough clusters and outliers are 
-also identified using the function ```rubikclust()``` from the R package ```KRIS```.
+IPCAPS (Iterative Pruning to CApture Population Structure) finds population
+structure in SNP data without labels. It works directly on ordinal data, such
+as SNP genotypes, and can pick up fine-level structure.
+
+## How it works
+
+IPCAPS builds on the iterative pruning PCA (ipPCA) algorithm of
+Intarapanich et al. (2009) <doi:10.1186/1471-2105-10-382> and
+Limpiti et al. (2011) <doi:10.1186/1471-2105-12-255>. It starts with all
+individuals in one group and repeats these steps on each group:
+
+1. Run principal component analysis (PCA) on the group.
+2. Use `rubikclust()` from the [KRIS](https://CRAN.R-project.org/package=KRIS)
+   package to find rough clusters and outliers.
+3. Split the group with multivariate Gaussian mixture modelling of the
+   principal components and EM clustering, as in Lebret et al. (2015)
+   <doi:10.18637/jss.v067.i06>.
+
+Subgroups that are too similar (Fst at or below `min.fst`) are merged back
+together. A group stops splitting when it has too little structure left
+(EigenFit below `threshold`) or fewer than `min.in.group` individuals.
+
+Steps 2 and 3 are the default method, `method = "mix"`. You can also choose
+`"mixmod"`, `"clara"`, `"pam"`, `"meanshift"`, `"apcluster"` or `"hclust"`.
 
 ## Installation
 
-You can install the released version of IPCAPS from [CRAN](https://CRAN.R-project.org) with:
+Install the released version from [CRAN](https://CRAN.R-project.org/package=IPCAPS):
 
 ``` r
 install.packages("IPCAPS")
 ```
-Alternatively, you can install the dev version of IPCAPS from [GitHub](https://github.com/kridsadakorn/ipcaps) with
+
+Or install the development version from
+[GitHub](https://github.com/kridsadakorn/ipcaps):
+
 ``` r
 install.packages("remotes")
 remotes::install_github("kridsadakorn/ipcaps", dependencies = TRUE)
 ```
 
-## Document
+## Quick start
 
-You can see the reference manual from: [https://www.biostatgen.org/ipcaps/](https://www.biostatgen.org/ipcaps/)
+The package ships with a small example: 103 individuals and 2,000 SNPs in
+PLINK binary format, plus a file with the known population of each
+individual.
 
-## Extra Supplementary Information for the IPCAPS paper
-
-**Fine-scale subpopulation detection via an SNP-based unsupervised method: A case study on the 1000 Genomes Project resources**
-
-*Kridsadakorn Chaichoompu, Alisa Wilantho, Pongsakorn Wangkumhang, Sissades Tongsima, Bruno Cavadas, Luísa Pereira, and Kristel Van Steen*
-
-You can see the extra supplementary information from: [https://www.biostatgen.org/paper_ipcaps/](https://www.biostatgen.org/paper_ipcaps/)
-
-## Example
-
-This is a basic example which shows you how to use the package:
-
-```{r example}
+```{r example, results = "hide", message = FALSE}
 library(IPCAPS)
 
-BED.file <- system.file("extdata", "ipcaps_example.bed", package = "IPCAPS")
-LABEL.file <- system.file("extdata", "ipcaps_example_individuals.txt.gz",
+bed_file <- system.file("extdata", "ipcaps_example.bed", package = "IPCAPS")
+label_file <- system.file("extdata", "ipcaps_example_individuals.txt.gz",
                           package = "IPCAPS")
-my.cluster1 <- ipcaps(bed = BED.file, label.file = LABEL.file, lab.col = 2,
-out = tempdir())
 
+result <- ipcaps(bed = bed_file, label.file = label_file, lab.col = 2,
+                 out = tempdir())
 ```
 
-The function `ipcaps` does unsupervised clustering, and here is the result:
+`ipcaps()` prints a progress log for every node it tests; it is hidden here.
+Compare the groups it found with the known labels:
 
 ```{r result}
-table(my.cluster1$cluster$label, my.cluster1$cluster$group)
+table(result$cluster$label, result$cluster$group)
 ```
 
-The output directory will be indicated in the console or in `my.cluster1$output.dir`. All result files are saved in the output directory. You can navigate to check the `html` visualizations there.
+IPCAPS separated `pop1` and `pop2` without seeing the labels, and put each of the
+three outliers in a group of its own.
+
+## Output files
+
+All results are saved in the output folder, whose path is printed at the end
+of the run and stored in `result$output.dir`:
 
 ```{r output}
-print(my.cluster1$output.dir)
-
-list.files(my.cluster1$output.dir)
+list.files(result$output.dir)
 ```
 
+- `groups.txt`: the group assigned to each individual.
+- `tree_*.html`: the clustering tree with scatter plots, scree plots and a
+  text summary. Open them in a web browser.
+- `images/`: the plot images used by the HTML pages.
+- `RData/`: intermediate data for each node.
 
+## Documentation
+
+- Reference manual: <https://www.biostatgen.org/ipcaps/>
+- Supplementary information for the IPCAPS paper:
+  <https://www.biostatgen.org/paper_ipcaps/>
+
+The paper:
+
+> Kridsadakorn Chaichoompu, Alisa Wilantho, Pongsakorn Wangkumhang,
+> Sissades Tongsima, Bruno Cavadas, Luísa Pereira, and Kristel Van Steen.
+> *Fine-scale subpopulation detection via an SNP-based unsupervised method:
+> A case study on the 1000 Genomes Project resources.*
+
+To cite the package in a publication, run `citation("IPCAPS")`.
 
 ## About
 
 * Prof. Kristel Van Steen, visit  <a href="http://bio3.giga.ulg.ac.be/" border=0 style="border:0; text-decoration:none; outline:none"><img width="40px" src="man/figures/bio3_logo.png" align="center" /></a><br />
 * Kridsadakorn Chaichoompu, visit <a href="https://www.biostatgen.org/" border=0 style="border:0; text-decoration:none; outline:none"><img width="110px" src="man/figures/biostatgen_logo.png" align="center" /></a><br />
-
