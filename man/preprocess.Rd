@@ -36,11 +36,11 @@ separated by a space or a tab. A big text file should be divided into smaller
 files to load faster. For instance, to input 3 files, use as: files=c(
 'input1.txt', 'input2.txt', 'input3.txt').}
 
-\item{label.file}{An additional useful information (called "labels" in
-IPCAPS) related subject, for example, geographic location or disease
+\item{label.file}{Additional useful information (called "labels" in
+IPCAPS) related to each subject, for example, geographic location or disease
 phenotype. These labels (one at a time) are used in displaying the clustering
 outcome of IPCAPS. A label file must contain at least one column. However,
-it may contain more than one column in which case each column need to be
+it may contain more than one column in which case each column needs to be
 separated by a space or a tab.}
 
 \item{lab.col}{The label in the label file to be used in the tree-like
@@ -52,10 +52,10 @@ of SNPs
 (raw.data) and a vector of labels (label).}
 
 \item{bed.infile}{A PLINK binary format consists of 3 files; bed, bim, and
-fam. To generate these files from PLINK, use option –make-bed. See more
+fam. To generate these files from PLINK, use the option \code{--make-bed}. See more
 details at: \url{http://zzz.bwh.harvard.edu/plink/data.shtml}.}
 
-\item{cate.list}{(Unimplemented) A list of categorical input file (text). For
+\item{cate.list}{(Unimplemented) A list of categorical input files (text). For
 instance, to input 3 files, use as: files=c('input1.txt', 'input2.txt',
 'input3.txt').}
 
@@ -83,7 +83,7 @@ Large Applications), "pam" (R: Partitioning Around Medoids (PAM) Object),
 subgroup.}
 
 \item{datatype}{To specify whether the input data are 'snp' or other type.
-Defalut = 'snp'.}
+Default = 'snp'.}
 
 \item{nonlinear}{(Unimplemented) To specify whether linear or non-linear
 method is used for IPCAPS analysis. If TRUE, non-linear method is used,
@@ -100,7 +100,7 @@ be considered as confounding variable.}
 
 \item{regression.col.last}{Refer to a covariate file, the last covariate to be
 considered as confounding variable. All the variables in between the
-cov.col.first and cov.col.last will be considered in the adjustment process.}
+regression.col.first and regression.col.last will be considered in the adjustment process.}
 
 \item{reg.method}{(Fixed) Specify a method for regression analysis.
 Default = 'linear'.}
@@ -109,7 +109,7 @@ Default = 'linear'.}
 PNG.}
 
 \item{no.plot}{No plot is generated if this option is TRUE. This option is
-useful when the system does not support X Windows in the unix based system.
+useful when the system does not support X Windows in the unix-based system.
 Default = FALSE.}
 }
 \value{

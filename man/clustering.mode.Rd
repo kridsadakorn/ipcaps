@@ -17,8 +17,8 @@ analyzed.}
 function. See \code{\link{ipcaps}} for available methods.}
 }
 \value{
-A vector of cluster assignment, for which cluster each individual
-belongs.
+A vector of cluster assignments, giving the cluster each individual
+belongs to.
 }
 \description{
 (Internal function) Select a clustering method to be used for the IPCAPS

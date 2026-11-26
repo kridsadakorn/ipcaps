@@ -29,9 +29,9 @@ iterative pruning to capture population structure. This version supports ordinal
 data which can be applied directly to SNP data to identify fine-level population 
 structure and it is built on the iterative pruning Principal Component Analysis 
 (ipPCA) algorithm by Intarapanich et al. (2009) <doi: 10.1186/1471-2105-10-382> 
-and Limpiti et al. (2011)<doi: 10.1186/1471-2105-12-255>. The IPCAPS 
+and Limpiti et al. (2011) <doi: 10.1186/1471-2105-12-255>. The IPCAPS 
 involves an iterative process using multiple splits based on multivariate 
-Gaussian mixture modeling of principal components and Clustering EM estimation 
+Gaussian mixture modeling of principal components and clustering EM estimation 
 as in Lebret et al. (2015) <doi: 10.18637/jss.v067.i06>. In each iteration, rough clusters and outliers are 
 also identified using the function ```rubikclust()``` from the R package ```KRIS```.
 
@@ -42,7 +42,7 @@ You can install the released version of IPCAPS from [CRAN](https://CRAN.R-projec
 ``` r
 install.packages("IPCAPS")
 ```
-Alternatively, you can install the dev version of IPCAPS from [Github](https://github.com/kridsadakorn/ipcaps) with
+Alternatively, you can install the dev version of IPCAPS from [GitHub](https://github.com/kridsadakorn/ipcaps) with
 ``` r
 install.packages("remotes")
 remotes::install_github("kridsadakorn/ipcaps", dependencies = TRUE)
@@ -62,7 +62,7 @@ You can see the extra supplementary information from: [https://www.biostatgen.or
 
 ## Example
 
-This is a basic example which shows you how to use the packages:
+This is a basic example which shows you how to use the package:
 
 ```{r example}
 library(IPCAPS)
@@ -75,13 +75,13 @@ out = tempdir())
 
 ```
 
-The function `ipcaps` does unsupervised clusering, and here is the result:
+The function `ipcaps` does unsupervised clustering, and here is the result:
 
 ```{r result}
 table(my.cluster1$cluster$label, my.cluster1$cluster$group)
 ```
 
-The output directory will be indicated in the console or in `my.cluster1$output.dir`. All result files are saved at:You can naviage to check the `html` visualizations in the output directory.
+The output directory will be indicated in the console or in `my.cluster1$output.dir`. All result files are saved in the output directory. You can navigate to check the `html` visualizations there.
 
 ```{r output}
 print(my.cluster1$output.dir)

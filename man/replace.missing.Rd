@@ -15,7 +15,7 @@ replace.missing(X, missing = NA, rep)
 \item{rep}{The new characters to replace the old characters, for example, 'NULL' or '-1'}
 }
 \value{
-A vector of data with replaced character for miss values
+A vector of data with replaced character for missing values
 }
 \description{
 (Internal function) Replace missing values by specified values, internally

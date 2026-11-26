@@ -8,7 +8,7 @@ criterion.}
 check.stopping(eigen.value, threshold)
 }
 \arguments{
-\item{eigen.value}{A vector of Eigenvalues return from \code{svd} ($d),
+\item{eigen.value}{A vector of Eigenvalues returned from \code{svd} ($d),
 \code{rARPACK::svds} ($d),  \code{eigen} ($values) or \code{rARPACK::eigs} ($values).}
 
 \item{threshold}{A threshold or a cutoff to stop the IPCAPS process. Also see
@@ -22,8 +22,8 @@ A list containing \code{status}, \code{eigen.value}, \code{eigen.fit},
 not met, or \code{1} representing that the criterion is met.
 \item \code{$eigen.value} is a vector of Eigenvalues as the input parameter.
 \item \code{$eigen.fit} is a vector of EigenFit values.
-\item \code{$threshold} is a threashold as the input parameter.
-\item \code{$no.significant.PC} is an estimated number of sinificant
+\item \code{$threshold} is a threshold as the input parameter.
+\item \code{$no.significant.PC} is an estimated number of significant
 principal components (PC).
 }
 }

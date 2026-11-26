@@ -12,11 +12,11 @@
 #' \code{PCs}, \code{eigen.fit}, \code{index}, and \code{label} as explained
 #' below:
 #' \itemize{
-#' \item \code{$PCs} is a matrix of pricipal components of this node.
-#' \item \code{$eigen.fit} is a number represeting the EigenFit value of this
+#' \item \code{$PCs} is a matrix of principal components of this node.
+#' \item \code{$eigen.fit} is a number representing the EigenFit value of this
 #' node.
-#' \item \code{$index} is a vector of row number (individuals) of \code{raw.data} (input data).
-#' \item \code{$label} is the vector of labels of all individuals that belongs
+#' \item \code{$index} is a vector of row numbers (individuals) of \code{raw.data} (input data).
+#' \item \code{$label} is the vector of labels of all individuals that belong
 #' to this node.
 #' }
 #'

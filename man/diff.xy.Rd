@@ -2,7 +2,7 @@
 % Please edit documentation in R/parallelization.R
 \name{diff.xy}
 \alias{diff.xy}
-\title{(Internal function) Check the different value of X and Y, internally used for
+\title{(Internal function) Check the difference between X and Y, internally used for
 parallelization}
 \usage{
 \method{diff}{xy}(x, y)
@@ -13,9 +13,9 @@ parallelization}
 \item{y}{The second number}
 }
 \value{
-The different number of \code{x} and \code{y}.
+The difference between \code{x} and \code{y}.
 }
 \description{
-(Internal function) Check the different value of X and Y, internally used for
+(Internal function) Check the difference between X and Y, internally used for
 parallelization
 }

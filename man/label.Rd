@@ -12,7 +12,7 @@ data(ipcaps_example)
 }
 \description{
 A dataset contains a character vector of 1,004 elements containing labels or
-populations of 1,004 individuals which they belong. Five populations and
+populations of 1,004 individuals to which they belong. Five populations and
 outliers were labeled as "pop1", "pop2", "pop3", "pop4", "pop5", and "outlier".
 }
 \seealso{

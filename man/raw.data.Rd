@@ -13,8 +13,8 @@ data(ipcaps_example)
 \description{
 The raw.data is the simulated dataset which consists of 3,000 independent SNPs
 and 1,004 individuals belonging to one of 5 populations (200 individuals
-each) and 4 outlying individuals. The matrix \code{raw.data} contains the number 0, 1,
-and 2 representing SNP in additive coding. The pairwise genetic distance between
+each) and 4 outlying individuals. The matrix \code{raw.data} contains the numbers 0, 1,
+and 2 representing SNP in additive coding. The pairwise genetic distances between
 populations are listed below (see Balding, 1995):
 \tabular{cccccc}{
 \tab pop1   \tab pop2   \tab  pop3  \tab  pop4  \tab  pop5  \cr

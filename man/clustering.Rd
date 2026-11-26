@@ -19,7 +19,7 @@ clustering(
 \arguments{
 \item{dataframe}{A data frame containing \code{raw.data} (matrix or data
 frame), \code{label} (vector), and \code{index} (vector). \code{raw.data}
-represents a matrix of subset of input data. \code{label} represents a vector
+represents a matrix of a subset of input data. \code{label} represents a vector
 of labels for all rows of \code{raw.data}. \code{index} represents a vector
 of indexes that are selected from the original input data.}
 
@@ -31,15 +31,15 @@ analyzed.}
 \item{threshold}{A threshold or a cutoff to stop the IPCAPS process. Also see
 \code{\link{ipcaps}} (the parameter \code{threshold}).}
 
-\item{min.fst}{A number represents a cutoff for mininum Fst value.}
+\item{min.fst}{A number represents a cutoff for minimum Fst value.}
 
 \item{method}{A clustering method selected from the \code{\link{ipcaps}}
 function. See \code{\link{ipcaps}} for available methods.}
 
-\item{min.in.group}{A integer represents a minimum number of group members.}
+\item{min.in.group}{An integer represents a minimum number of group members.}
 
 \item{datatype}{To specify whether the input data are 'snp' or other type.
-Defalut = 'snp'.}
+Default = 'snp'.}
 
 \item{nonlinear}{(Unimplemented) To specify whether linear or non-linear
 method is used for IPCAPS analysis. If TRUE, non-linear method is used,

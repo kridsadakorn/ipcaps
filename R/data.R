@@ -2,8 +2,8 @@
 #'
 #' The raw.data is the simulated dataset which consists of 3,000 independent SNPs
 #' and 1,004 individuals belonging to one of 5 populations (200 individuals
-#' each) and 4 outlying individuals. The matrix \code{raw.data} contains the number 0, 1,
-#' and 2 representing SNP in additive coding. The pairwise genetic distance between
+#' each) and 4 outlying individuals. The matrix \code{raw.data} contains the numbers 0, 1,
+#' and 2 representing SNP in additive coding. The pairwise genetic distances between
 #' populations are listed below (see Balding, 1995):
 #' \tabular{cccccc}{
 #'      \tab pop1   \tab pop2   \tab  pop3  \tab  pop4  \tab  pop5  \cr
@@ -34,7 +34,7 @@
 #' Synthetic dataset containing population labels for the dataset \code{raw.data}
 #'
 #' A dataset contains a character vector of 1,004 elements containing labels or
-#' populations of 1,004 individuals which they belong. Five populations and
+#' populations of 1,004 individuals to which they belong. Five populations and
 #' outliers were labeled as "pop1", "pop2", "pop3", "pop4", "pop5", and "outlier".
 #'
 #' @name label
@@ -54,7 +54,7 @@
 #'
 #' A dataset contains a numeric matrix of 1,004 rows and 10 columns of top 10
 #' PCs calculated from the dataset \code{raw.data}. The PCs were calculated
-#' using linear principal component analysis (PCA), see more datails at
+#' using linear principal component analysis (PCA), see more details at
 #' \code{KRIS::cal.pc.linear}
 #'
 #' @name PC

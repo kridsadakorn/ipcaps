@@ -25,7 +25,7 @@ ipcaps(
 }
 \arguments{
 \item{bed}{A PLINK binary format consists of 3 files; bed, bim, and fam. To
-generate these files from PLINK, use option –make-bed. See more details at:
+generate these files from PLINK, use the option \code{--make-bed}. See more details at:
 \href{http://zzz.bwh.harvard.edu/plink/data.shtml}{harvard.edu}.}
 
 \item{rdata}{In case of re-analysis, it is convenient to run IPCAPS using the
@@ -38,11 +38,11 @@ separated by a space or a tab. A big text file should be divided into smaller
 files to load faster. For instance, to input 3 files, use as: files=c(
 'input1.txt', 'input2.txt', 'input3.txt').}
 
-\item{label.file}{An additional useful information (called "labels" in
-IPCAPS) related subject, for example, geographic location or disease
+\item{label.file}{Additional useful information (called "labels" in
+IPCAPS) related to each subject, for example, geographic location or disease
 phenotype. These labels (one at a time) are used in displaying the clustering
 outcome of IPCAPS. A label file must contain at least one column. However,
-it may contain more than one column in which case each column need to be
+it may contain more than one column in which case each column needs to be
 separated by a space or a tab.}
 
 \item{lab.col}{The label in the label file to be used in the tree-like
@@ -83,7 +83,7 @@ to 0.18. The smaller, the potentially finer the substructure can be. Default
 subgroup. Default = 20.}
 
 \item{no.plot}{No plot is generated if this option is TRUE. This option is
-useful when the system does not support X Windows in the unix based system.
+useful when the system does not support X Windows in the unix-based system.
 Default = FALSE.}
 }
 \value{
@@ -93,8 +93,8 @@ output.dir stores a result directory. The object cluster contains 4 columns,
 group, node, label, and row.number. The column group contains the assigned
 groups from IPCAPS. The column node contains node numbers in a tree as
 illustrated in the HTML result files. The column label contains the given
-labels that is set to the parameter label. The column row.number contains
-indices to an input data, which is matched to row numbers of input matrix.
+labels that are set to the parameter label. The column row.number contains
+indices to the input data, which are matched to row numbers of input matrix.
 All clustering result files are saved in one directory (as specified by out)
 containing assigned groups, hierarchical trees of group membership, PC plots,
 and binary data for further analysis.
@@ -103,7 +103,7 @@ and binary data for further analysis.
 \item \code{$snp.info} is a data.frame of SNP information from BIM file.
 \item \code{$ind.info} is a data.frame of individual information from FAM file.
 }
-If function return \code{NULL}, it means the input files are not in proper
+If the function returns \code{NULL}, it means the input files are not in proper
 format.
 }
 \description{
@@ -118,10 +118,10 @@ identified using our own method called rubikclust (R package \pkg{KRIS}).
 }
 \details{
 The computational time depends on the number of individuals.
-Consequentially, if large data sets are analyzed, it may be necessary first
+Consequently, if large data sets are analyzed, it may be necessary first
 to split data into smaller files, and then load into computer memory (with
 parameter 'files'). Internally, the split files are merged to construct
-a com-prehensive matrix.
+a comprehensive matrix.
 }
 \examples{
 
@@ -168,8 +168,8 @@ of highly structured populations. BMC Bioinformatics 10, 382. doi:10.1186/
 1471-2105-10-382.
 
 Lebret, R., Iovleff, S., Langrognet, F., Biernacki, C., Celeux, G., and
-Govaert, G. (2015). Rmixmod: TheRPackage of the Model-Based Unsupervised,
-Supervised, and Semi-Supervised ClassificationMixmodLibrary. J. Stat. Softw.
+Govaert, G. (2015). Rmixmod: The R Package of the Model-Based Unsupervised,
+Supervised, and Semi-Supervised Classification Mixmod Library. J. Stat. Softw.
 67. doi:10.18637/jss.v067.i06.
 
 Limpiti, T., Intarapanich, A., Assawamakin, A., Shaw, P. J., Wangkumhang, P.,

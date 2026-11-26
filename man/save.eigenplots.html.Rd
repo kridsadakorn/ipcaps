@@ -15,7 +15,7 @@ from the \code{\link{ipcaps}} function.}
 }
 \description{
 Generate HTML file called 'tree_scree.html' from the result of
-\code{\link{ipcaps}}. This function is a part of workflow in
+\code{\link{ipcaps}}. This function is a part of the workflow in
 \code{\link{save.plots}}. The clustering result is shown as a tree rendering
 by the online Google Organizational Chart library. Note that the Internet is
 required to view the HTML file.

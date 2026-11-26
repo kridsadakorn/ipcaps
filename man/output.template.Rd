@@ -5,7 +5,7 @@
 \alias{output.template}
 \title{Internal Output Template}
 \format{
-A list with with 5 objects
+A list with 5 objects
 }
 \usage{
 output.template
@@ -20,17 +20,17 @@ This object defines a common template for generating output messages or structur
 \code{$lno_leafnode}, \code{$lno_body}, and \code{$template} as explained
 below:
 \describe{
-\item{lno_title}{A index number of \code{$template} that a title of HTML
+\item{lno_title}{An index number of \code{$template} that a title of HTML
 file is replaced.}
-\item{lno_data}{A index number of \code{$template} that a data section in
+\item{lno_data}{An index number of \code{$template} that a data section in
 the HTML file is replaced.}
-\item{lno_leafnode}{A index number of \code{$template} that a leaf-node
+\item{lno_leafnode}{An index number of \code{$template} that a leaf-node
 section in the HTML file is replaced.}
-\item{lno_body}{A index number of \code{$template} that a body section in
+\item{lno_body}{An index number of \code{$template} that a body section in
 the HTML file is replaced.}
 \item{template}{A vector of characters for HTML file.}
 }
 
-This is a list of HTML output template.
+This is a list of HTML output templates.
 }
 \keyword{internal}

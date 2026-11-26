@@ -17,13 +17,13 @@ details:
 \itemize{
 \item \code{group} represents group membership of IPCAPS result.
 \item \code{node} represents node numbers of IPCAPS result.
-\item \code{label} represents labels of rows in orginal input data.
-\item \code{row.number} represents row numbers of orginal input data.
+\item \code{label} represents labels of rows in original input data.
+\item \code{row.number} represents row numbers of original input data.
 }
 }
 \description{
 Export clustering result of
-\code{\link{ipcaps}} to text file called 'groups.txt'.
+\code{\link{ipcaps}} to a text file called 'groups.txt'.
 }
 \details{
 After running, this function exports the file called 'groups.txt' to the same result

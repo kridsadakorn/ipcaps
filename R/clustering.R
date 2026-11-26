@@ -3,7 +3,7 @@
 #'
 #' @param dataframe A data frame containing \code{raw.data} (matrix or data
 #' frame), \code{label} (vector), and \code{index} (vector). \code{raw.data}
-#' represents a matrix of subset of input data. \code{label} represents a vector
+#' represents a matrix of a subset of input data. \code{label} represents a vector
 #' of labels for all rows of \code{raw.data}. \code{index} represents a vector
 #' of indexes that are selected from the original input data.
 #' @param node An integer representing the current node number which is being
@@ -11,12 +11,12 @@
 #' @param result.dir An output directory
 #' @param threshold A threshold or a cutoff to stop the IPCAPS process. Also see
 #' \code{\link{ipcaps}} (the parameter \code{threshold}).
-#' @param min.fst A number represents a cutoff for mininum Fst value.
+#' @param min.fst A number represents a cutoff for minimum Fst value.
 #' @param method A clustering method selected from the \code{\link{ipcaps}}
 #' function. See \code{\link{ipcaps}} for available methods.
-#' @param min.in.group A integer represents a minimum number of group members.
+#' @param min.in.group An integer represents a minimum number of group members.
 #' @param datatype To specify whether the input data are 'snp' or other type.
-#' Defalut = 'snp'.
+#' Default = 'snp'.
 #' @param nonlinear (Unimplemented) To specify whether linear or non-linear
 #' method is used for IPCAPS analysis. If TRUE, non-linear method is used,
 #' otherwise linear method is used. Default = FALSE.
@@ -185,7 +185,7 @@ clustering <- function( dataframe, node=1, result.dir, threshold, min.fst,method
       cat(paste0("Node ",node," times took ",time.taken," secs\n"))
 
      if (length(new.index) > 1){
-        cat(paste0("Node ",node,": ",length(index)," individuals were splitted into: ",length(new.index)," groups\n"))
+        cat(paste0("Node ",node,": ",length(index)," individuals were split into ",length(new.index)," groups\n"))
         ret = list("status"=0,"node"=node,"new.index"=new.index)
       }else{
         cat(paste0("Node ",node,": No split was performed because only one cluster detected\n"))

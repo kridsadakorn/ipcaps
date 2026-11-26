@@ -4,13 +4,13 @@
 #' \code{$lno_leafnode}, \code{$lno_body}, and \code{$template} as explained
 #' below:
 #' \describe{
-#'   \item{lno_title}{A index number of \code{$template} that a title of HTML
+#'   \item{lno_title}{An index number of \code{$template} that a title of HTML
 #'   file is replaced.}
-#'   \item{lno_data}{A index number of \code{$template} that a data section in
+#'   \item{lno_data}{An index number of \code{$template} that a data section in
 #'   the HTML file is replaced.}
-#'   \item{lno_leafnode}{A index number of \code{$template} that a leaf-node
+#'   \item{lno_leafnode}{An index number of \code{$template} that a leaf-node
 #'   section in the HTML file is replaced.}
-#'   \item{lno_body}{A index number of \code{$template} that a body section in
+#'   \item{lno_body}{An index number of \code{$template} that a body section in
 #'   the HTML file is replaced.}
 #'   \item{template}{A vector of characters for HTML file.}
 #' }
@@ -19,8 +19,8 @@
 #' @title Internal Output Template
 #' @docType data
 #' @description This object defines a common template for generating output messages or structures within the IPCAPS package.
-#' @details This is a list of HTML output template.
-#' @format A list with with 5 objects
+#' @details This is a list of HTML output templates.
+#' @format A list with 5 objects
 #' @keywords internal
 
 output.template = list()

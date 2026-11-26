@@ -2,7 +2,7 @@
 % Please edit documentation in R/save.plots.label.html.R
 \name{save.plots.label.html}
 \alias{save.plots.label.html}
-\title{Generate HTML file for scatter plots which data points are highlighted by given labels}
+\title{Generate HTML file for scatter plots in which data points are highlighted by given labels}
 \usage{
 save.plots.label.html(output.dir)
 }
@@ -15,7 +15,7 @@ from the \code{\link{ipcaps}} function.}
 }
 \description{
 Generate HTML file called 'tree_scatter_label.html' from the
-result of \code{\link{ipcaps}}. This function is a part of workflow in
+result of \code{\link{ipcaps}}. This function is a part of the workflow in
 \code{\link{save.plots}}. The clustering result is shown as a tree rendering
 by the online Google Organizational Chart library. Note that the Internet is
 required to view the HTML file.

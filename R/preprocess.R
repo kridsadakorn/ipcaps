@@ -5,11 +5,11 @@
 #' separated by a space or a tab. A big text file should be divided into smaller
 #' files to load faster. For instance, to input 3 files, use as: files=c(
 #' 'input1.txt', 'input2.txt', 'input3.txt').
-#' @param label.file An additional useful information (called "labels" in
-#' IPCAPS) related subject, for example, geographic location or disease
+#' @param label.file Additional useful information (called "labels" in
+#' IPCAPS) related to each subject, for example, geographic location or disease
 #' phenotype. These labels (one at a time) are used in displaying the clustering
 #' outcome of IPCAPS. A label file must contain at least one column. However,
-#' it may contain more than one column in which case each column need to be
+#' it may contain more than one column in which case each column needs to be
 #' separated by a space or a tab.
 #' @param lab.col The label in the label file to be used in the tree-like
 #' display of IPCAPS clustering results.
@@ -18,9 +18,9 @@
 #' of SNPs
 #' (raw.data) and a vector of labels (label).
 #' @param bed.infile A PLINK binary format consists of 3 files; bed, bim, and
-#' fam. To generate these files from PLINK, use option –make-bed. See more
+#' fam. To generate these files from PLINK, use the option `--make-bed`. See more
 #' details at: \url{http://zzz.bwh.harvard.edu/plink/data.shtml}.
-#' @param cate.list (Unimplemented) A list of categorical input file (text). For
+#' @param cate.list (Unimplemented) A list of categorical input files (text). For
 #' instance, to input 3 files, use as: files=c('input1.txt', 'input2.txt',
 #' 'input3.txt').
 #' @param result.dir To set an absolute path for IPCAPS output. If the specified output
@@ -40,7 +40,7 @@
 #' @param min.in.group Minimum number of individuals to constitute a cluster or
 #' subgroup.
 #' @param datatype To specify whether the input data are 'snp' or other type.
-#' Defalut = 'snp'.
+#' Default = 'snp'.
 #' @param nonlinear (Unimplemented) To specify whether linear or non-linear
 #' method is used for IPCAPS analysis. If TRUE, non-linear method is used,
 #' otherwise linear method is used. Default = FALSE.
@@ -52,13 +52,13 @@
 #' be considered as confounding variable.
 #' @param regression.col.last Refer to a covariate file, the last covariate to be
 #' considered as confounding variable. All the variables in between the
-#' cov.col.first and cov.col.last will be considered in the adjustment process.
+#' regression.col.first and regression.col.last will be considered in the adjustment process.
 #' @param reg.method (Fixed) Specify a method for regression analysis.
 #' Default = 'linear'.
 #' @param plot.as.pdf To export plots as PDF. When omitted, plots are saved as
 #' PNG.
 #' @param no.plot No plot is generated if this option is TRUE. This option is
-#' useful when the system does not support X Windows in the unix based system.
+#' useful when the system does not support X Windows in the unix-based system.
 #' Default = FALSE.
 #'
 #' @return A data frame of input data.
@@ -75,7 +75,7 @@ preprocess <- function( files, label.file, lab.col, rdata.infile, bed.infile, ca
   if (reanalysis==FALSE){
     #New analysis
     if (file.exists(result.dir)){
-      cat(paste0("Note: the directory '",result.dir,"' is existed."),"\n")
+      cat(paste0("Note: the directory '",result.dir,"' already exists."),"\n")
       sub.dir = "cluster_output"
       i = 0
       tmp.dir = file.path(result.dir,sub.dir)
@@ -105,9 +105,9 @@ preprocess <- function( files, label.file, lab.col, rdata.infile, bed.infile, ca
   }else{
     #Old analysis
     if (file.exists(result.dir)){
-      cat(paste0("Note:  directory '",result.dir,"' is existed."),"\n")
+      cat(paste0("Note:  directory '",result.dir,"' already exists."),"\n")
     }else{
-      cat(paste0("Error:  directory '",result.dir,"' is not existed. Please refer to a result directory."),"\n")
+      cat(paste0("Error:  directory '",result.dir,"' does not exist. Please refer to a result directory."),"\n")
       quit()
     }
   }
@@ -154,7 +154,7 @@ preprocess <- function( files, label.file, lab.col, rdata.infile, bed.infile, ca
       raw.data = tmp2
 
     }else{
-      cat(paste0("Loading: the file '",file.name,"' is existed."),"\n")
+      cat(paste0("Loading: the file '",file.name,"' already exists."),"\n")
       #load rawdata file to prepare node 1
       load(file.name)
       index = seq(1,length(raw.data[,1]))
@@ -243,7 +243,7 @@ preprocess <- function( files, label.file, lab.col, rdata.infile, bed.infile, ca
        compress = 'bzip2')
 
 
-  #Check if node 1 is existed
+  #Check if node 1 exists
   file.name = file.path(result.dir,"RData","node1.RData")
   if (!file.exists(file.name)){
     save(index,file=file.name, compress = 'bzip2')
@@ -254,7 +254,7 @@ preprocess <- function( files, label.file, lab.col, rdata.infile, bed.infile, ca
 
 #' (Internal function) Manipulate categorical input files
 #'
-#' @param files IPCAPS supports categorical data, which rows represent features
+#' @param files IPCAPS supports categorical data, in which rows represent features
 #' and columns represent subjects or individuals. Each column needs to be
 #' separated by a space or a tab. A big text file should be divided into smaller
 #' files to load faster. For instance, to input 3 files, use as: files=c(

@@ -9,8 +9,8 @@
 #' @param method A clustering method selected from the \code{\link{ipcaps}}
 #' function. See \code{\link{ipcaps}} for available methods.
 #'
-#' @return A vector of cluster assignment, for which cluster each individual
-#' belongs.
+#' @return A vector of cluster assignments, giving the cluster each individual
+#' belongs to.
 #'
 #' @import stats
 #' @import fpc

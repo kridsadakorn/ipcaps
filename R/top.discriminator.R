@@ -15,7 +15,7 @@
 #' It needs to be in PLINK format (bim). See more details at:
 #' \url{http://zzz.bwh.harvard.edu/plink/data.shtml}.
 #' @param use.node.number To specify whether a group number or a node number
-#' is be used. If TRUE, a node nubmer is used instead. Default = FALSE.
+#' is used. If TRUE, a node number is used instead. Default = FALSE.
 #' @param num.top A number of top Fst SNPs to be returned. This parameter is
 #' used when \code{percentile} is FALSE. Default = 100.
 #' @param percentile A percentile for top Fst SNPs to be returned. This parameter
@@ -25,15 +25,15 @@
 #' is TRUE. Default = FALSE.
 #' @param use.path A logical value to indicate whether \code{result.path} is
 #' used instead of \code{cluster.obj}. Importantly, \code{result.path} needs to
-#' be set. This parameter only work with the IPCAPS's result from version 1.1.7
+#' be set. This parameter only works with the IPCAPS's result from version 1.1.7
 #' onward. Default = FALSE.
-#' @param result.path A path to an result directory of IPCAPS. This parameter is
-#' used when \code{use.path} is TRUE. This parameter only work with the IPCAPS's
+#' @param result.path A path to a result directory of IPCAPS. This parameter is
+#' used when \code{use.path} is TRUE. This parameter only works with the IPCAPS's
 #' result from version 1.1.7 onward.
 #'
-#' @return The returned value is a data.frame of SNP information sorting by Fst
+#' @return The returned value is a data.frame of SNP information sorted by Fst
 #' in descending order, which contains 7 columns, chr, SNP, centimorgans,
-#' position, allele1, allele2, and Fst. The column 1-6 are SNP information from
+#' position, allele1, allele2, and Fst. The columns 1-6 are SNP information from
 #' the bim file. The column Fst contains estimated Fst between group1 and group2.
 #'
 #' @export

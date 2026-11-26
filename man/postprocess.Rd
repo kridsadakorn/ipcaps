@@ -20,8 +20,8 @@ below for more details:
 \itemize{
 \item \code{group} represents group membership of IPCAPS result.
 \item \code{node} represents node numbers of IPCAPS result.
-\item \code{label} represents labels of rows in orginal input data.
-\item \code{row.number} represents row numbers of orginal input data.
+\item \code{label} represents labels of rows in original input data.
+\item \code{row.number} represents row numbers of original input data.
 }
 }
 \description{

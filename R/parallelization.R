@@ -1,20 +1,20 @@
-#' (Internal function) Check the different value of X and Y, internally used for
+#' (Internal function) Check the difference between X and Y, internally used for
 #' parallelization
 #'
 #' @param x The first number
 #' @param y The second number
 #'
-#' @return The different number of \code{x} and \code{y}.
+#' @return The difference between \code{x} and \code{y}.
 
 diff.xy = function(x,y){
   ret = abs(x-y)
   return(ret)
 }
 
-#' (Internal function) Calculae a vector of EigenFit values, internally used for
+#' (Internal function) Calculate a vector of EigenFit values, internally used for
 #' parallelization
 #'
-#' @param eigen.value A vector of Eigenvalues return from \code{\link{svd}}
+#' @param eigen.value A vector of Eigenvalues returned from \code{\link{svd}}
 #' ($d), \code{rARPACK::svds} ($d),  \code{\link{eigen}}
 #' ($values) or \code{rARPACK::eigs} ($values).
 #'
@@ -33,7 +33,7 @@ cal.eigen.fit = function(eigen.value){
 #' (Internal function) Calculate a vector of different values from a vector of
 #' EigenFit values, internally used for parallelization
 #'
-#' @param eigen.value A vector of Eigenvalues return from \code{svd} ($d),
+#' @param eigen.value A vector of Eigenvalues returned from \code{svd} ($d),
 #' \code{rARPACK::svds} ($d), \code{eigen} ($values) or \code{rARPACK::eigs} ($values).
 #'
 #' @return A vector of different values from a vector of EigenFit values
@@ -83,7 +83,7 @@ do.glm = function(X,PC,method="linear"){
 #' @param missing The old characters representing a missing value, for example, 'NA' or '-'
 #' @param rep The new characters to replace the old characters, for example, 'NULL' or '-1'
 #'
-#' @return A vector of data with replaced character for miss values
+#' @return A vector of data with replaced character for missing values
 
 
 replace.missing <- function(X,missing=NA,rep){

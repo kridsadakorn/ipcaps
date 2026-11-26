@@ -2,7 +2,7 @@
 #' Export the IPCAPS result to a text file
 #'
 #' @description Export clustering result of
-#' \code{\link{ipcaps}} to text file called 'groups.txt'.
+#' \code{\link{ipcaps}} to a text file called 'groups.txt'.
 #'
 #' @param result.dir A result directory as the \code{$output} object returned
 #' from the \code{\link{ipcaps}} function.
@@ -13,8 +13,8 @@
 #' \itemize{
 #' \item \code{group} represents group membership of IPCAPS result.
 #' \item \code{node} represents node numbers of IPCAPS result.
-#' \item \code{label} represents labels of rows in orginal input data.
-#' \item \code{row.number} represents row numbers of orginal input data.
+#' \item \code{label} represents labels of rows in original input data.
+#' \item \code{row.number} represents row numbers of original input data.
 #' }
 #'
 #' @details After running, this function exports the file called 'groups.txt' to the same result

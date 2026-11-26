@@ -6,7 +6,7 @@
 \alias{IPCAPS-package}
 \title{IPCAPS : Iterative Pruning to CApture Population Structure}
 \description{
-An unsupervised clustering algorithm based on iterative pruning is for capturing
+An unsupervised clustering algorithm based on iterative pruning for capturing
 population structure. This version supports ordinal data which can be applied
 directly to SNP data to identify fine-level population structure and it is
 built on the iterative pruning Principal Component Analysis (ipPCA) algorithm
@@ -46,8 +46,8 @@ PCA improves resolution of highly structured populations. BMC Bioinformatics
 10, 382.
 
 Lebret, R., Iovleff, S., Langrognet, F., Biernacki, C., Celeux, G., and
-Govaert, G. (2015). Rmixmod: TheRPackage of the Model-Based Unsupervised,
-Supervised, and Semi-Supervised ClassificationMixmodLibrary. J. Stat. Softw.
+Govaert, G. (2015). Rmixmod: The R Package of the Model-Based Unsupervised,
+Supervised, and Semi-Supervised Classification Mixmod Library. J. Stat. Softw.
 67.
 
 Limpiti, T., Intarapanich, A., Assawamakin, A., Shaw, P.J., Wangkumhang, P.,

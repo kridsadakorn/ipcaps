@@ -1,8 +1,8 @@
 
-#' Generate HTML file for scatter plots which all data points are highlighted by IPCAPS clusters
+#' Generate HTML file for scatter plots in which all data points are highlighted by IPCAPS clusters
 #'
 #' @description Generate HTML file called 'tree_scatter_cluster.html' from the
-#' result of \code{\link{ipcaps}}. This function is a part of workflow in
+#' result of \code{\link{ipcaps}}. This function is a part of the workflow in
 #' \code{\link{save.plots}}. The clustering result is shown as a tree rendering
 #' by the online Google Organizational Chart library. Note that the Internet is
 #' required to view the HTML file.

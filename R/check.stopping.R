@@ -2,7 +2,7 @@
 #' (Internal function) Check whether the IPCAPS process meets the stopping
 #' criterion.
 #'
-#' @param eigen.value A vector of Eigenvalues return from \code{svd} ($d),
+#' @param eigen.value A vector of Eigenvalues returned from \code{svd} ($d),
 #' \code{rARPACK::svds} ($d),  \code{eigen} ($values) or \code{rARPACK::eigs} ($values).
 #' @param threshold A threshold or a cutoff to stop the IPCAPS process. Also see
 #' \code{\link{ipcaps}} (the parameter \code{threshold}).
@@ -14,8 +14,8 @@
 #' not met, or \code{1} representing that the criterion is met.
 #' \item \code{$eigen.value} is a vector of Eigenvalues as the input parameter.
 #' \item \code{$eigen.fit} is a vector of EigenFit values.
-#' \item \code{$threshold} is a threashold as the input parameter.
-#' \item \code{$no.significant.PC} is an estimated number of sinificant
+#' \item \code{$threshold} is a threshold as the input parameter.
+#' \item \code{$no.significant.PC} is an estimated number of significant
 #' principal components (PC).
 #' }
 #'

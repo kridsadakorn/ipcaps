@@ -8,7 +8,7 @@ EigenFit values, internally used for parallelization}
 \method{diff}{eigen.fit}(eigen.value)
 }
 \arguments{
-\item{eigen.value}{A vector of Eigenvalues return from \code{svd} ($d),
+\item{eigen.value}{A vector of Eigenvalues returned from \code{svd} ($d),
 \code{rARPACK::svds} ($d), \code{eigen} ($values) or \code{rARPACK::eigs} ($values).}
 }
 \value{

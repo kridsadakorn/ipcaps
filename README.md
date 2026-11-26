@@ -21,10 +21,10 @@ pruning to capture population structure. This version supports ordinal
 data which can be applied directly to SNP data to identify fine-level
 population structure and it is built on the iterative pruning Principal
 Component Analysis (ipPCA) algorithm by Intarapanich et al. (2009)
-\<doi: 10.1186/1471-2105-10-382\> and Limpiti et al. (2011)\<doi:
+\<doi: 10.1186/1471-2105-10-382\> and Limpiti et al. (2011) \<doi:
 10.1186/1471-2105-12-255\>. The IPCAPS involves an iterative process
 using multiple splits based on multivariate Gaussian mixture modeling of
-principal components and Clustering EM estimation as in Lebret et
+principal components and clustering EM estimation as in Lebret et
 al. (2015) \<doi: 10.18637/jss.v067.i06\>. In each iteration, rough
 clusters and outliers are also identified using the function
 `rubikclust()` from the R package `KRIS`.
@@ -39,7 +39,7 @@ install.packages("IPCAPS")
 ```
 
 Alternatively, you can install the dev version of IPCAPS from
-[Github](https://github.com/kridsadakorn/ipcaps) with
+[GitHub](https://github.com/kridsadakorn/ipcaps) with
 
 ``` r
 install.packages("remotes")
@@ -64,7 +64,7 @@ You can see the extra supplementary information from:
 
 ## Example
 
-This is a basic example which shows you how to use the packages:
+This is a basic example which shows you how to use the package:
 
 ``` r
 library(IPCAPS)
@@ -87,7 +87,7 @@ out = tempdir())
 #>  data type: snp
 #>  missing: NA
 #> In preprocessing step
-#> Note: the directory '/var/folders/k6/3_1zxcc90dgd495vv1432wf40000gn/T//RtmpfrFxIQ' is existed. 
+#> Note: the directory '/var/folders/k6/3_1zxcc90dgd495vv1432wf40000gn/T//RtmpfrFxIQ' already exists. 
 #> The result files will be saved to this directory: /var/folders/k6/3_1zxcc90dgd495vv1432wf40000gn/T//RtmpfrFxIQ/cluster_output 
 #> Input data: 103 individuals, 2000 markers
 #> Start calculating
@@ -110,7 +110,7 @@ out = tempdir())
 #> Node 1: Checking Fst of group 2 and group 4
 #> Node 1: Checking Fst of group 3 and group 4
 #> Node 1 times took 0.190147161483765 secs
-#> Node 1: 103 individuals were splitted into: 4 groups
+#> Node 1: 103 individuals were split into 4 groups
 #> Node 1: Return status 0
 #> Node 1: Split to sub-nodes
 #> Node 1: Saving /var/folders/k6/3_1zxcc90dgd495vv1432wf40000gn/T//RtmpfrFxIQ/cluster_output/RData/node2.RData
@@ -177,7 +177,7 @@ out = tempdir())
 #> Time difference of 0.05382204 secs
 #> Node 5: Checking Fst of group 1 and group 2
 #> Node 5 times took 0.0761079788208008 secs
-#> Node 5: 100 individuals were splitted into: 2 groups
+#> Node 5: 100 individuals were split into 2 groups
 #> Node 5: Return status 0
 #> Node 5: Split to sub-nodes
 #> Node 5: Saving /var/folders/k6/3_1zxcc90dgd495vv1432wf40000gn/T//RtmpfrFxIQ/cluster_output/RData/node6.RData
@@ -229,7 +229,7 @@ out = tempdir())
 #> Total runtime is 3.20907402038574 sec
 ```
 
-The function `ipcaps` does unsupervised clusering, and here is the
+The function `ipcaps` does unsupervised clustering, and here is the
 result:
 
 ``` r
@@ -242,8 +242,8 @@ table(my.cluster1$cluster$label, my.cluster1$cluster$group)
 ```
 
 The output directory will be indicated in the console or in
-`my.cluster1$output.dir`. All result files are saved at:You can naviage
-to check the `html` visualizations in the output directory.
+`my.cluster1$output.dir`. All result files are saved in the output directory. You can navigate
+to check the `html` visualizations there.
 
 ``` r
 print(my.cluster1$output.dir)

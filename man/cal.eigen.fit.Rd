@@ -2,13 +2,13 @@
 % Please edit documentation in R/parallelization.R
 \name{cal.eigen.fit}
 \alias{cal.eigen.fit}
-\title{(Internal function) Calculae a vector of EigenFit values, internally used for
+\title{(Internal function) Calculate a vector of EigenFit values, internally used for
 parallelization}
 \usage{
 cal.eigen.fit(eigen.value)
 }
 \arguments{
-\item{eigen.value}{A vector of Eigenvalues return from \code{\link{svd}}
+\item{eigen.value}{A vector of Eigenvalues returned from \code{\link{svd}}
 ($d), \code{rARPACK::svds} ($d),  \code{\link{eigen}}
 ($values) or \code{rARPACK::eigs} ($values).}
 }
@@ -16,6 +16,6 @@ cal.eigen.fit(eigen.value)
 A vector of all possible values for EigenFit.
 }
 \description{
-(Internal function) Calculae a vector of EigenFit values, internally used for
+(Internal function) Calculate a vector of EigenFit values, internally used for
 parallelization
 }

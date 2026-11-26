@@ -1,3 +1,7 @@
+# IPCAPS 1.1.12
+
+* Fixed spelling and grammar in the function documentation, README, DESCRIPTION and NEWS, corrected the citation of Rmixmod, and reworded console messages ("already exists", "were split into") (ISSUE-004).
+
 # IPCAPS 1.1.11
 
 * Rewrote `inst/CITATION` with `bibentry()` and `c(person())` instead of the old-style `citEntry()`/`personList()`, and fixed the package name in its text version (ISSUE-001).
@@ -15,12 +19,12 @@ Problems when reading CITATION file:
 
 # IPCAPS 1.1.9
 
-* Update the package according to R v4.1.3
+* Updated the package according to R v4.1.3
 
 # IPCAPS 1.1.8
 
 * Updated the package according to R v4.0.2
-* Reduce the sizes of example files
+* Reduced the sizes of example files
 
 # IPCAPS 1.1.7
 
@@ -30,7 +34,7 @@ Problems when reading CITATION file:
 
 # IPCAPS 1.1.6
 
-* Corrected descripton of export.gorups
+* Corrected the description of export.groups
 
 
 # IPCAPS 1.1.5
@@ -43,19 +47,19 @@ Problems when reading CITATION file:
 # IPCAPS 1.1.4
 
 * Added references in the DESCRIPTION file
-* Added single quotes for Software's names in the DESCRRIPTION file
+* Added single quotes for software names in the DESCRIPTION file
 
 
 # IPCAPS 1.1.3
 
-*Fixed Text in DESCRIPTION and README.Rmd
+* Fixed text in DESCRIPTION and README.Rmd
 
 # IPCAPS 1.1.2
 
 * Removed all examples for roxygen2 for all internal functions
 * Removed all "library(IPCAPS)" in unit tests and examples
 * All example files were changed from ```simSNP*``` to ```IPCAPS_example*``` 
-* Added example file in inst/extdata/IPCAPS_example.RData to used in the example of ipcaps()
+* Added example file in inst/extdata/IPCAPS_example.RData to use in the example of ipcaps()
 
 
 # IPCAPS 1.1.1
@@ -64,13 +68,13 @@ Problems when reading CITATION file:
 * Moved the nested functions in pasre.categorical.data and preprocess to parallelization.R
 * Added roxygen2 code to pasre.categorical.data, replace.missing, do.glm
 * In roxygen part, changed from getwd() to tempdir()
-* Fixed errors according to check as cran
-* Fixed function,  preprocess(): changed filename.label to label.file
+* Fixed errors according to check as CRAN
+* Fixed function, preprocess(): changed filename.label to label.file
 
 
 # IPCAPS 1.1.0
 
-* In check.stopping(), changed from eigen.fit = max(eigen.fit.vec[1:2]) to eigen.fit = max(eigen.fit.vec). This change may affect clustering result.
+* In check.stopping(), changed from eigen.fit = max(eigen.fit.vec[1:2]) to eigen.fit = max(eigen.fit.vec). This change may affect clustering results.
 
 
 # IPCAPS 1.0.7
@@ -107,7 +111,7 @@ top.discriminator
 
 # IPCAPS 1.0.5
 
-* Fixed functions, Removed the old RD files and added roxygen script to create manual for these functions:
+* Fixed functions, removed the old RD files and added roxygen script to create manual for these functions:
 ```
 preprocess
 process.each.node
@@ -129,7 +133,7 @@ postprocess
 
 # IPCAPS 1.0.3.0
 
-* Fixed functions, eemoved the old RD files and added roxygen script to create manual for these functions:
+* Fixed functions, removed the old RD files and added roxygen script to create manual for these functions:
 ```
 diff.eigen.fit
 diff.xy
@@ -168,9 +172,9 @@ between two groups.
 * ```read.bed``` Read the binary PLINK format (BED, BIM, and FAM)
 * ```rubikclust``` A function for unsupervised clustering to detect rough 
 structures and outliers.
-* ```write.bed``` Write an list of SNP object to the binary PLINK format (BED, 
+* ```write.bed``` Write a list of SNP objects to the binary PLINK format (BED, 
 BIM, and FAM)
-* ```xxt``` A function for calculating matrix multipication between a matrix and 
+* ```xxt``` A function for calculating matrix multiplication between a matrix and 
 its transpose for large data.
 
 ## Initial R data 
@@ -189,7 +193,7 @@ dataset simsnp.
 
 ## Updates
 
-From the initial idea, some functions were changed their names:
+From the initial idea, some functions had their names changed:
 
 * The name of function ```cal.PC.linear``` was changed to ```cal.pc.linear```.
 * The name of function ```plot.3views``` was changed to ```plot3views```.

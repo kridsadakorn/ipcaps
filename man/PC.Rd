@@ -14,7 +14,7 @@ data(ipcaps_example)
 \description{
 A dataset contains a numeric matrix of 1,004 rows and 10 columns of top 10
 PCs calculated from the dataset \code{raw.data}. The PCs were calculated
-using linear principal component analysis (PCA), see more datails at
+using linear principal component analysis (PCA), see more details at
 \code{KRIS::cal.pc.linear}
 }
 \seealso{
