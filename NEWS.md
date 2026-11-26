@@ -1,3 +1,8 @@
+# IPCAPS 1.1.14
+
+* Replaced the PLINK format link, which fails CRAN's URL check (SSL error), with the PLINK 1.9 file format page, and fixed dead links in the README (lifecycle, Zenodo DOI, BIO3) (ISSUE-006).
+* Tests: fixed random seeds, each test writes to its own temporary folder and cleans it up, the ipcaps test has its own name, and a stray `Rplots.pdf` was removed from `tests/` (ISSUE-006).
+
 # IPCAPS 1.1.13
 
 * Rewrote the README to be easier to read: a short "How it works" section, a quick start that hides the long progress log, a description of the output files, and an updated R-CMD-check badge (ISSUE-005).

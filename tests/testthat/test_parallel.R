@@ -59,8 +59,9 @@ context("test do.glm")
 
 test_that("test do.glm",{
 
+  set.seed(1)
   PC <- matrix(runif(300, min = 0, max = 3),ncol = 3)
-  X <- sample(c(0,1,2), size = 100, replace = T)
+  X <- sample(c(0,1,2), size = 100, replace = TRUE)
 
   method <- "linear"
   res <- do.glm(X,PC,method)
@@ -85,6 +86,7 @@ context("test replace.missing")
 
 test_that("test replace.missing",{
 
+  set.seed(1)
   X <- runif(20, min = 0, max = 3)
   X[c(2,4,8,13,17)] <- NA
   missing.char <- NA

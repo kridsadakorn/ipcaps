@@ -53,7 +53,7 @@ of SNPs
 
 \item{bed.infile}{A PLINK binary format consists of 3 files; bed, bim, and
 fam. To generate these files from PLINK, use the option \code{--make-bed}. See more
-details at: \url{http://zzz.bwh.harvard.edu/plink/data.shtml}.}
+details at: \url{https://www.cog-genomics.org/plink/1.9/formats#bed}.}
 
 \item{cate.list}{(Unimplemented) A list of categorical input files (text). For
 instance, to input 3 files, use as: files=c('input1.txt', 'input2.txt',

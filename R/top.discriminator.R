@@ -13,7 +13,7 @@
 #' @param bim.file Option: In case that SNP information is not provided to
 #' \code{\link{ipcaps}}, an absolute path of SNP information file is required.
 #' It needs to be in PLINK format (bim). See more details at:
-#' \url{http://zzz.bwh.harvard.edu/plink/data.shtml}.
+#' \url{https://www.cog-genomics.org/plink/1.9/formats#bed}.
 #' @param use.node.number To specify whether a group number or a node number
 #' is used. If TRUE, a node number is used instead. Default = FALSE.
 #' @param num.top A number of top Fst SNPs to be returned. This parameter is

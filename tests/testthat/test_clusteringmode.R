@@ -2,10 +2,12 @@ context("test clustering.mode")
 
 test_that("test clustering.mode",{
 
-  PCs <- matrix(runif(300), byrow = T, ncol = 3)
+  set.seed(1)
+  PCs <- matrix(runif(300), byrow = TRUE, ncol = 3)
   node <- 0
   no.significant.PC <- 3
-  workdir <- tempdir()
+  workdir <- file.path(tempdir(), "test_clustering_mode")
+  dir.create(workdir, showWarnings = FALSE)
 
   #Interrupt the regular workflow in order to test the function
   targetdir <- file.path(workdir,"RData")
@@ -48,6 +50,5 @@ test_that("test clustering.mode",{
   expect_length(res,100)
   expect_type(res, "double")
 
-  file.remove(file1)
-  file.remove(targetdir)
+  unlink(workdir, recursive = TRUE)
 })
