@@ -6,7 +6,7 @@
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/kridsadakorn/ipcaps/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/kridsadakorn/ipcaps/actions/workflows/R-CMD-check.yaml)
 [![CRAN status](https://www.r-pkg.org/badges/version/IPCAPS)](https://CRAN.R-project.org/package=IPCAPS)
-[![codecov](https://codecov.io/gh/kridsadakorn/ipcaps/branch/master/graph/badge.svg?token=GGF640V5QY)](https://codecov.io/gh/kridsadakorn/ipcaps)
+[![codecov](https://codecov.io/gh/kridsadakorn/ipcaps/branch/master/graph/badge.svg?token=GGF640V5QY)](https://app.codecov.io/gh/kridsadakorn/ipcaps)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Lifecycle: maturing](https://img.shields.io/badge/lifecycle-maturing-blue.svg)](https://lifecycle.r-lib.org/articles/stages.html)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4499566.svg)](https://doi.org/10.5281/zenodo.4499566)

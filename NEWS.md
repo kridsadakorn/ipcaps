@@ -1,3 +1,7 @@
+# IPCAPS 1.1.15
+
+* Updated the codecov link in the README to `https://app.codecov.io/gh/kridsadakorn/ipcaps`, because the old address redirects (HTTP 301), which win-builder's URL check reports (ISSUE-007).
+
 # IPCAPS 1.1.14
 
 * Replaced the PLINK format link, which fails CRAN's URL check (SSL error), with the PLINK 1.9 file format page, and fixed dead links in the README (lifecycle, Zenodo DOI, BIO3) (ISSUE-006).
