@@ -29,8 +29,8 @@ This parameter is used when \code{use.path} is FALSE.}
 
 \item{bim.file}{Option: In case that SNP information is not provided to
 \code{\link{ipcaps}}, an absolute path of SNP information file is required.
-It needs to be in PLINK format (bim). See more details at:
-\url{https://www.cog-genomics.org/plink/1.9/formats#bed}.}
+It needs to be in PLINK format (bim).
+PLINK (Chang et al. 2015, GigaScience 4:7) is at \url{https://github.com/chrchang/plink-ng}.}
 
 \item{use.node.number}{To specify whether a group number or a node number
 is used. If TRUE, a node number is used instead. Default = FALSE.}

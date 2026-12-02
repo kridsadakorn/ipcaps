@@ -18,8 +18,8 @@
 #' of SNPs
 #' (raw.data) and a vector of labels (label).
 #' @param bed.infile A PLINK binary format consists of 3 files; bed, bim, and
-#' fam. To generate these files from PLINK, use the option `--make-bed`. See more
-#' details at: \url{https://www.cog-genomics.org/plink/1.9/formats#bed}.
+#' fam. To generate these files from PLINK, use the option `--make-bed`.
+#' PLINK (Chang et al. 2015, GigaScience 4:7) is at \url{https://github.com/chrchang/plink-ng}.
 #' @param cate.list (Unimplemented) A list of categorical input files (text). For
 #' instance, to input 3 files, use as: files=c('input1.txt', 'input2.txt',
 #' 'input3.txt').

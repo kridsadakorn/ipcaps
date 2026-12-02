@@ -1,3 +1,7 @@
+# IPCAPS 1.1.17
+
+* Replaced the PLINK file format links (www.cog-genomics.org) in the help pages of `ipcaps()`, `preprocess()` and `top.discriminator()` with a citation of the PLINK paper and a link to the PLINK source on GitHub, because the site timed out during CRAN's URL check on win-builder (ISSUE-009).
+
 # IPCAPS 1.1.16
 
 * Added a package word list (`.aspell/`) so CRAN's DESCRIPTION spell check accepts the cited author names (Intarapanich, Lebret) and "et al.". This removes the "Possibly misspelled words in DESCRIPTION" NOTE (ISSUE-008).
