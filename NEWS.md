@@ -1,3 +1,7 @@
+# IPCAPS 1.1.16
+
+* Added a package word list (`.aspell/`) so CRAN's DESCRIPTION spell check accepts the cited author names (Intarapanich, Lebret) and "et al.". This removes the "Possibly misspelled words in DESCRIPTION" NOTE (ISSUE-008).
+
 # IPCAPS 1.1.15
 
 * Updated the codecov link in the README to `https://app.codecov.io/gh/kridsadakorn/ipcaps`, because the old address redirects (HTTP 301), which win-builder's URL check reports (ISSUE-007).
